@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|c:\\malmi samaranayaka\\3. malmi\\qa studies\\automation-c#\\projectone\\one\\projectswan\\basepage\\baseclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:basepage\\baseclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\tests\\logintest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:tests\\logintest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\pages\\addcustomerpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:pages\\addcustomerpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\tests\\createassessmentinpersonjobtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:tests\\createassessmentinpersonjobtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\pages\\odoologinpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:pages\\odoologinpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\pages\\odooleadlistingpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:pages\\odooleadlistingpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\pages\\customerhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F12C55E5-E0D2-4427-8F17-E710E0E5EEC5}|ProjectSwan.csproj|solutionrelative:pages\\customerhomepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseClass.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\BasePage\\BaseClass.cs",
+              "RelativeDocumentMoniker": "BasePage\\BaseClass.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\BasePage\\BaseClass.cs",
+              "RelativeToolTip": "BasePage\\BaseClass.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-08T05:33:57.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginTest.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Tests\\LoginTest.cs",
+              "RelativeDocumentMoniker": "Tests\\LoginTest.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Tests\\LoginTest.cs",
+              "RelativeToolTip": "Tests\\LoginTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T15:51:07.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OdooLoginPage.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\OdooLoginPage.cs",
+              "RelativeDocumentMoniker": "Pages\\OdooLoginPage.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\OdooLoginPage.cs",
+              "RelativeToolTip": "Pages\\OdooLoginPage.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAnwBQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T09:56:27.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateAssessmentInPersonJobTest.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Tests\\CreateAssessmentInPersonJobTest.cs",
+              "RelativeDocumentMoniker": "Tests\\CreateAssessmentInPersonJobTest.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Tests\\CreateAssessmentInPersonJobTest.cs",
+              "RelativeToolTip": "Tests\\CreateAssessmentInPersonJobTest.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAUwDsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T09:48:08.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OdooLeadListingPage.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\OdooLeadListingPage.cs",
+              "RelativeDocumentMoniker": "Pages\\OdooLeadListingPage.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\OdooLeadListingPage.cs",
+              "RelativeToolTip": "Pages\\OdooLeadListingPage.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAcwBoAAABnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T10:04:44.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerHomePage.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\CustomerHomePage.cs",
+              "RelativeDocumentMoniker": "Pages\\CustomerHomePage.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\CustomerHomePage.cs",
+              "RelativeToolTip": "Pages\\CustomerHomePage.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAnwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T21:35:23.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddCustomerPage.cs",
+              "DocumentMoniker": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\AddCustomerPage.cs",
+              "RelativeDocumentMoniker": "Pages\\AddCustomerPage.cs",
+              "ToolTip": "C:\\Malmi Samaranayaka\\3. Malmi\\QA Studies\\Automation-C#\\ProjectOne\\One\\ProjectSwan\\Pages\\AddCustomerPage.cs",
+              "RelativeToolTip": "Pages\\AddCustomerPage.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABIAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T04:06:35.458Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

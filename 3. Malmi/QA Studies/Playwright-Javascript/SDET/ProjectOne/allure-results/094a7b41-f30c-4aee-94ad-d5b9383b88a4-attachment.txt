@@ -1,0 +1,7 @@
+page title is Promise {
+  <pending>,
+  [Symbol(async_id_symbol)]: 7521,
+  [Symbol(trigger_async_id_symbol)]: 5684,
+  [Symbol(kResourceStore)]: undefined
+}
+Page url is :  [Function: url]

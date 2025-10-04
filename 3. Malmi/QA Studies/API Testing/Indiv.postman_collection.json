@@ -1,0 +1,492 @@
+{
+	"info": {
+		"_postman_id": "eabe829a-d63e-4278-90f6-67c734373a81",
+		"name": "Indiv",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "3022923"
+	},
+	"item": [
+		{
+			"name": "Vet Pricing",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"console.clear();"
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\",",
+							"() => ",
+							"{",
+							"    pm.collectionVariables.set('vetostat', 'RV10020030001');",
+							"    pm.response.to.have.status(200);",
+							"}",
+							");",
+							"",
+							"/*",
+							"pm.test(\"Verify the scenario where incorrect vetostat number gives warning message\",",
+							"() => ",
+							"{",
+							"    ",
+							"    pm.collectionVariables.set('vetostat', '100200oo30002')",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(2);",
+							"    pm.expect(response.message).to.be.eql(\"Clinic not found in shop, the veterinarian must connect at least once on the shop\");",
+							"",
+							"}",
+							");",
+							"*/",
+							"",
+							"pm.test(\"Verify the scenario where valid vetostat number gives price list\",",
+							"() => ",
+							"{",
+							"    ",
+							"    pm.collectionVariables.set('vetostat', 'RV10020030001');",
+							"    const response = pm.response.json();",
+							"    let len = response.Individualis.length;",
+							"    pm.collectionVariables.set('priceListLength', len);",
+							"    pm.expect(response.Individualis.length).to.be.greaterThan(0);",
+							"   ",
+							"}",
+							");"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{X-API-Key}}",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "fr",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://{{shop-host}}/api/clinic/{{vetostat}}/pricing",
+					"protocol": "https",
+					"host": [
+						"{{shop-host}}"
+					],
+					"path": [
+						"api",
+						"clinic",
+						"{{vetostat}}",
+						"pricing"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Clinic Stripe status",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\",",
+							"() => ",
+							"{",
+							"pm.response.to.have.status(200);",
+							"}",
+							");",
+							"",
+							"/*",
+							"pm.test(\"Verify the scenario where Stripe account not created\",",
+							"() => ",
+							"{",
+							"    ",
+							"    pm.collectionVariables.set('vetostat', 'RV55093')",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(0);",
+							"     pm.expect(response.stripe_status).to.be.eql(5);",
+							"",
+							"}",
+							");",
+							"*/",
+							"",
+							"",
+							"pm.test(\"Verify the scenario where Stripe account is created, TOS are accepted but not verified - Restricted status\",",
+							"() => ",
+							"{",
+							"    pm.collectionVariables.set('vetostat', 'stageVetostat21102019_01')",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(0);",
+							"    pm.expect(response.stripe_status).to.be.eql(2);",
+							"    pm.expect(response.message).to.be.contain(\"Merci de vous connecter sur My Shop afin de finaliser la création de votre compte\")",
+							"}",
+							");"
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"console.clear();"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{X-API-Key}}",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "fr",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://{{shop-host}}/api/clinic/{{vetostat}}/stripe-status",
+					"protocol": "https",
+					"host": [
+						"{{shop-host}}"
+					],
+					"path": [
+						"api",
+						"clinic",
+						"{{vetostat}}",
+						"stripe-status"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Subscription cancellation",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\",",
+							"() => ",
+							"{",
+							"pm.response.to.have.status(200);",
+							"}",
+							");",
+							"",
+							"/*",
+							"pm.test(\" Verify the scenario when user enter not existing order ID as 'subscriptionNumber'\", () => {",
+							"    ",
+							"    pm.collectionVariables.set('Subscription-Cancellation-Number','CMDE-2023-08-10-64d4727eeeb11');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(2);",
+							"    pm.expect(response.message).to.be.eql('No subscription found');",
+							"} );",
+							"*/",
+							"",
+							"/*",
+							"pm.test(\" Verify that API doesn't work when 'subscriptionNumber' is empty\", () => {",
+							"    ",
+							"    pm.collectionVariables.set('Subscription-Cancellation-Number','');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(2);",
+							"    pm.expect(response.message).to.be.eql('No subscription found');",
+							"} );",
+							"*/",
+							"",
+							"/*",
+							"pm.test(\" Verify that API works properly when valid 'subscriptionNumber' is provided\", () => {",
+							"    pm.collectionVariables.set('Subscription-Cancellation-Number','CMDE-2023-08-23-64e642a266497');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(0);",
+							"    pm.expect(response.canceledOnInvoiceEngine).to.be.eql(true);",
+							"    pm.expect(response.canceledOnIconec).to.be.eql(true);",
+							"} );",
+							"*/",
+							"",
+							"/*",
+							"pm.test(\"Verify the scenario when user enter already cancelled subscription number as 'subscriptionNumber'\", () => {",
+							"    pm.collectionVariables.set('Subscription-Cancellation-Number','CMDE-2023-08-10-64d4727eeebee');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(2);",
+							"    pm.expect(response.message).to.be.eql(\"The subscription is not active\");",
+							"} );",
+							"*/",
+							"",
+							"/*",
+							"pm.test(\"Verify the scenario when user enter one-time order ID as 'subscriptionNumber'\", () => {",
+							"    pm.collectionVariables.set('Subscription-Cancellation-Number','CMDE-2023-08-03-64cb6466efc63');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eql(2);",
+							"    pm.expect(response.message).to.be.eql(\"The subscription is not active\");",
+							"} );",
+							"*/"
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"console.clear();"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{X-API-Key}}",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "fr",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://{{shop-host}}/api/subscription/:subscriptionNumber/cancel",
+					"protocol": "https",
+					"host": [
+						"{{shop-host}}"
+					],
+					"path": [
+						"api",
+						"subscription",
+						":subscriptionNumber",
+						"cancel"
+					],
+					"variable": [
+						{
+							"key": "subscriptionNumber",
+							"value": "{{Subscription-Cancellation-Number}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Vet email change",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\",",
+							"    () => {",
+							"        pm.collectionVariables.set('userGuid','e23b036dfaeb0e9f309c99b28b9d7723');",
+							"        pm.response.to.have.status(200);",
+							"    }",
+							");",
+							"",
+							"/*",
+							"//new email address = malmi+us_one_vet_001@valuein.fr",
+							"pm.test(\"Verify that vet email address cannot be changed when it is already exists in the clixray database\" , () => {",
+							"",
+							"    pm.collectionVariables.set('userGuid','RV10020031');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eqls(1);",
+							"    pm.expect(response.errorCode).to.be.eqls(3);",
+							"    pm.expect(response.message).to.be.contain('New email already exists on another user with guid');",
+							"    pm.expect(response.message).to.be.contain('in Clixray database.');",
+							"    ",
+							"})",
+							"*/",
+							"",
+							"/*",
+							"//new email address = \tstage.vet.katalon@gmail.com",
+							"pm.test(\"Verify that vet email address cannot be changed when it is already exists in the shop database\" , () => {",
+							"",
+							"    pm.collectionVariables.set('userGuid','RV10020031');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eqls(1);",
+							"    pm.expect(response.errorCode).to.be.eqls(2);",
+							"    pm.expect(response.message).to.be.contain('New email already exists on another user with guid  in shop database.');",
+							"    ",
+							"})",
+							"*/",
+							"",
+							"/*",
+							"// email address =  stage.vet.katalo",
+							"pm.test('Verify that unable to update vet email address when User GUID is incorrect', () => {",
+							"    pm.collectionVariables.set('userGuid','123');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eqls(1);",
+							"    pm.expect(response.message).to.be.contain('User not found in shop.');",
+							"})",
+							"*/",
+							"",
+							"/* ",
+							"// email address =  New_malmi+fr_one_vet_001@valuein.fr",
+							"pm.test('Verify that vet email address can be successfully changed for a valid GUID', () => {",
+							"    //pm.collectionVariables.set('userGuid', 'e23b036dfaeb0e9f309c99b28b9d7723');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eqls(0);",
+							"    pm.expect(response.message).to.be.contain('Success');",
+							"})",
+							"*/",
+							"",
+							"/*",
+							"// email address =  New_malmi+fr_one_vet_002@valuein.fr",
+							"pm.test('Verify that when GUID is empty, it gives 404 error', () => {",
+							" pm.response.to.have.status(404);",
+							"})",
+							"*/",
+							"",
+							"/*",
+							"",
+							"pm.test('Verify that vet email address can be successfully changed for a valid GUID', () => {",
+							"    //pm.collectionVariables.set('userGuid', 'e23b036dfaeb0e9f309c99b28b9d7723');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eqls(0);",
+							"    pm.expect(response.message).to.be.contain('Success');",
+							"})",
+							"*/",
+							"",
+							"/*",
+							"//email address =  New_malmi+fr_one_vet_001@valuein.fr",
+							"//change the \"Accept-Language\" to \"de\" and try to change vet email who belongs to fr",
+							"pm.test('Verify that vet email address cannot be changed when Accept-Language is mis-matched', () => {",
+							"    m.collectionVariables.set('userGuid', 'e23b036dfaeb0e9f309c99b28b9d7723');",
+							"    const response = pm.response.json();",
+							"    pm.expect(response.status).to.be.eqls();",
+							"    pm.expect(response.message).to.be.contain('');",
+							"})",
+							"*/"
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"console.clear();"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{X-API-Key}}",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "de",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"malmi+fr_o888ne_000vellt_ll0jj01@valuein.fr\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://{{shop-host}}/api/clixray/users/:user_guid",
+					"protocol": "https",
+					"host": [
+						"{{shop-host}}"
+					],
+					"path": [
+						"api",
+						"clixray",
+						"users",
+						":user_guid"
+					],
+					"variable": [
+						{
+							"key": "user_guid",
+							"value": "{{userGuid}}"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "shop-host",
+			"value": "shop address",
+			"type": "string"
+		},
+		{
+			"key": "X-API-Key",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"key": "Subscription-Cancellation-Number",
+			"value": "Subscription Cancellation Number",
+			"type": "string"
+		},
+		{
+			"key": "vetostat",
+			"value": "vetostat",
+			"type": "string"
+		},
+		{
+			"key": "programCode",
+			"value": "programCode",
+			"type": "string"
+		},
+		{
+			"key": "userGuid",
+			"value": "userGuid",
+			"type": "string"
+		},
+		{
+			"key": "priceListLength",
+			"value": ""
+		}
+	]
+}
